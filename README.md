@@ -1,20 +1,22 @@
 # 🚀 Proyecto: NIGHT CLASS
 
 **Miembros del Equipo:**
-* [Nombre Alumno/a 1]
-* [Nombre Alumno/a 2]
+* [Alejandro Sosa]
+* [Abel Rodriguez]
 
 ---
 
 ## 📖 Nuestra Historia (El "Skin")
 
-**Temática del Juego:** Escape / Misterio en el Instituto.
+**Temática del Juego:** Mazmorra Olvidada
 
 **Premisa:**
-> No sabes qué ha pasado. Justo cuando terminabas las clases te quedaste el último como siempre recogiendo tus cosas. Pero algo pasó. Lo último que recuerdas es que sentiste mucho frío y todo se volvió oscuro. Ahora estás en tu clase, pero es de noche y el instituto está cerrado. ¿Nadie te ha visto? ¿Por qué las limpiadoras no te han despertado?
+> Escuchas a lo lejos el sonido de un sable de acero arrastrándose y rebotando lentamente por un suelo irregular, levemente solapado por lo que parecen ser pasos de una criatura que dudas de que sea humana. Cuando consigues abrir los ojos, sin siquiera recordar quién eres, te das cuenta de que estás en lo que parece ser una cárcel en una mazmorra derruida, oxidada, y con cierto olor a azufre. Logras observar algo de luz de unas velas a lo lejos que alumbran lo justo y necesario.
+>
+> En tu celda hay una cama, una estantería y un váter roto. 
 
 **Objetivo:**
-Descubrir qué ha pasado y encontrar una forma de salir del instituto.
+Descubrir qué ha pasado y encontrar una forma de salir de esta mazmorra
 
 ---
 
