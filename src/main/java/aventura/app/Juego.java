@@ -72,6 +72,7 @@ public class Juego {
 
                 case "ayuda":
 
+                    ayuda();
                     break;
 
                 case "derecha":
@@ -132,6 +133,8 @@ public class Juego {
     */
     }
 
+    //metodo derecha
+    
     public static void irDerecha() {
         if (habitacionActual == 0 && tieneLlaveVerde) {
             if (habitacionActual < habitaciones.length - 1) {
@@ -148,6 +151,7 @@ public class Juego {
         }
     }
 
+    //metodo izquierda
     public static void irIzquierda() {
         if (habitacionActual > 0) {
             habitacionActual--;
@@ -156,47 +160,60 @@ public class Juego {
             System.out.println("No puedes ir por ahí.");
         }
     }
-        public static void mirar() {
-            boolean hayObjeto = false;
-            for (int i = 0; i < objetosMapa[habitacionActual].length; i++) {
-                String objetoActual = objetosMapa[habitacionActual][i];
-                if (objetoActual != null) {
-                    System.out.println("En la sala hay: " + objetoActual);
-                    hayObjeto = true;
-                }
-            }
-            if (!hayObjeto) {
-                System.out.println("No hay nada en la sala.");
+    
+    //metodo mirar
+    
+    public static void mirar() {
+        boolean hayObjeto = false;
+        for (int i = 0; i < objetosMapa[habitacionActual].length; i++) {
+            String objetoActual = objetosMapa[habitacionActual][i];
+            if (objetoActual != null) {
+                System.out.println("En la sala hay: " + objetoActual);
+                hayObjeto = true;
             }
         }
+        if (!hayObjeto) {
+            System.out.println("No hay nada en la sala.");
+        }
+    }
 
-        private static boolean tieneLlaveVerde = false;
+    private static boolean tieneLlaveVerde = false;
+    
+//metodo coger
+    public static void coger(String objeto) {
+        boolean objetoEncontrado = false;
+        for (int i = 0; i < objetosMapa[habitacionActual].length; i++) {
+            String objetoActual = objetosMapa[habitacionActual][i];
 
-        public static void coger(String objeto) {
-            boolean objetoEncontrado = false;
-            for (int i = 0; i < objetosMapa[habitacionActual].length; i++) {
-                String objetoActual = objetosMapa[habitacionActual][i];
+            if (objetoActual != null && objetoActual.equals(objeto)) {
+                objetoEncontrado = true;
 
-                if (objetoActual != null && objetoActual.equals(objeto)) {
-                    objetoEncontrado = true;
-
-                    for (int j = 0; j < inventario.length; j++) {
-                        if (inventario[j] == null) {
-                            inventario[j] = objeto;
-                            objetosMapa[habitacionActual][i] = null;
-                            System.out.println("Has cogido la " + objeto);
-                        }
-
-                        if (objeto.equals("llave verde")) {
-                            tieneLlaveVerde = true;
-                        }
-
-                        return;
-
+                for (int j = 0; j < inventario.length; j++) {
+                    if (inventario[j] == null) {
+                        inventario[j] = objeto;
+                        objetosMapa[habitacionActual][i] = null;
+                        System.out.println("Has cogido la " + objeto);
                     }
+
+                    if (objeto.equals("llave verde")) {
+                        tieneLlaveVerde = true;
+                    }
+
+                    return;
+
                 }
             }
         }
     }
+//metodo ayuda
+    public static void ayuda() {
+        System.out.println("Lista de comandos:");
+        System.out.println("1.derecha");
+        System.out.println("2.izquierda");
+        System.out.println("3.coger");
+        System.out.println("4.mirar");
+        System.out.println("5.inventario");
+        System.out.println("6.salir");
 
-
+    }
+}
