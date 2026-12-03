@@ -75,6 +75,7 @@ public class Juego {
 
                 case "derecha":
                    irDerecha();
+
                     break;
 
                 case "izquierda":
@@ -100,6 +101,8 @@ public class Juego {
 
                 default:
                     System.out.println("este comando no existe");
+
+
 
                 // TODO 3: Leer el comando del usuario por teclado
                 //System.out.print("\n> ");
@@ -129,14 +132,43 @@ public class Juego {
     */
     }
     public static void irDerecha(){
-        if (habitacionActual < habitaciones.length - 1) {
-            habitacionActual++;
-            System.out.println(habitaciones[habitacionActual]);
-        } else {
-            System.out.println("No puedes ir por ahí.");
+        for (int i = 0; i < inventario.length; i++) {
+            if (habitacionActual == 0){
+                if (inventario[i].equals("llave verde")) {
+                    if (habitacionActual < habitaciones.length - 1) {
+                        habitacionActual++;
+                        System.out.println(habitaciones[habitacionActual]);
+                    } else {
+                        System.out.println("No puedes ir por ahí.");
+                    }
+                }
+
+            }
+            }
+        for (int i = 0; i < inventario.length; i++) {
+            if (habitacionActual == 1){
+                if (inventario[i].equals("llave roja")) {
+                    if (habitacionActual < habitaciones.length - 1) {
+                        habitacionActual++;
+                        System.out.println(habitaciones[habitacionActual]);
+                    } else {
+                        System.out.println("No puedes ir por ahí.");
+                    }
+                }
+            }
+        }
+        for (int i = 0; i < inventario.length; i++) {
+            if (habitacionActual == 2){
+                if (inventario[i].equals("llave azul")) {
+                    //se acaba el juego cuando usas la llave azul porque sales de la mazmorra
+                    }
+                }
+            }
         }
 
-    }
+
+
+
 
     public static void irIzquierda(){
         if (habitacionActual > 0) {
