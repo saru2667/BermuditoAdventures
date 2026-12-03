@@ -65,9 +65,13 @@ public class Juego {
         System.out.println("Muévete por el mapa con IZQUIERDA y DERECHA");
 
         // TODO 2: Iniciar el bucle principal del juego (game loop)
+        
+        //bucle while del juego
         while (jugando) {
             System.out.print("\n> ");
             String comando = scanner.nextLine().trim().toLowerCase();
+            
+            //swicht
             switch (comando) {
 
                 case "ayuda":
@@ -95,6 +99,7 @@ public class Juego {
 
                 case "inventario":
 
+                    mostrarInventario();
                     break;
 
 
@@ -205,6 +210,7 @@ public class Juego {
             }
         }
     }
+    
 //metodo ayuda
     public static void ayuda() {
         System.out.println("Lista de comandos:");
@@ -215,5 +221,14 @@ public class Juego {
         System.out.println("5.inventario");
         System.out.println("6.salir");
 
+    }
+    
+//metodo inventario
+    public static void mostrarInventario(){
+        for (int i = 0; i < inventario.length; i++) {
+            if (inventario[i] != null) {
+                System.out.println(inventario[i]);
+            }
+        }
     }
 }
