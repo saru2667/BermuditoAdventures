@@ -17,19 +17,18 @@ public class Juego {
     // El mapa de habitaciones.
     // TODO: (Skin) ¡Rellenad esto con vuestras descripciones!
     private static String[] habitaciones = {
-            "Estás en la celda. Hay una puerta en los barrotes delante de tí.",  // Posición 0
-            "Sales del pasillo de las celdas, Estás en el oficina del comandante. Hay una puerta a la DERECHA (celda), DELANTE una puerta cerrada con llave (???) y a la IZQUIERDA un agujero (???).", // Posición 1
-            "Estás en la cueva. detrás tuyo está el agujero por el que entraste y delante tuyo una vagoneta y otro agujero", // Posición 2
+            "Estás en la celda. Hay una puerta en los barrotes a la derecha.",  // Posición 0
+            "Sales al pasillo de las celdas y a tu derecha tienes la oficina del guardia y a tu izquierda tu celda", // Posición 1
+            "Estás en la oficina del guardia y a tu izquierda tienes la puerta para volver al pasillo", // Posición 2
             // Borra las habitaciones y escribe las tuyas
     };
 
     // Los objetos que hay en cada habitación.
     // TODO: (Skin) Rellenad esto con vuestros objetos
     private static String[][] objetosMapa = {
-            {"piedra", "mechero de cuerda"},          // Objetos en Habitación 0
-            {"pala", "Diario del guardia"},           // Objetos en Habitación 1
-            {"llave", "Bote de líquido extraño"},     // Objetos en Habitación 2
-            {null, null},     // Objetos en Habitación 3
+            {"llave verde", null},          // Objetos en Habitación 0
+            {"llave roja", "Diario del guardia"},           // Objetos en Habitación 1
+            {"llave azul", "Bote de líquido extraño"},     // Objetos en Habitación 2
     };
 
     // El inventario del jugador. Tamaño fijo.
@@ -58,7 +57,6 @@ public class Juego {
         System.out.println("oxidada, y con cierto olor a azufre.  Logras observar algo de luz de unas ");
         System.out.println("velas a lo lejos que alumbran lo justo y necesario.");
         System.out.println("");
-        System.out.println("Introduce cualquier carácter para empezar");
         // TODO 1b: Muestra la descripción de la primera habitación
         // Pista: System.out.println(habitaciones[...]);
 
