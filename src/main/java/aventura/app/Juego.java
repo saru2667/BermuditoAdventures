@@ -62,33 +62,46 @@ public class Juego {
         // TODO 1b: Muestra la descripción de la primera habitación
         // Pista: System.out.println(habitaciones[...]);
 
+        System.out.println("Estás en la celda. Hay una puerta en los barrotes a la derecha");
+        System.out.println("Muévete por el mapa con IZQUIERDA y DERECHA");
 
         // TODO 2: Iniciar el bucle principal del juego (game loop)
         while (jugando) {
             System.out.print("\n> ");
             String comando = scanner.nextLine().trim().toLowerCase();
+                        switch (comando) {
 
-            System.out.println("Estás en la celda. Hay una puerta en los barrotes a la izquierda");
-            System.out.println("Muévete por el mapa con IZQUIERDA y DERECHA");
+                case "ayuda":
 
-            switch (comando) {
-                case "DERECHA":
-                    if (habitacionActual < habitaciones.length - 1) {
-                        habitacionActual++;
-                        System.out.println(habitaciones[habitacionActual]);
-                    } else {
-                        System.out.println("No puedes ir por ahí.");
-                    }
                     break;
 
-                case "IZQUIERDA":
-                    if (habitacionActual > 0) {
-                        habitacionActual--;
-                        System.out.println(habitaciones[habitacionActual]);
-                    } else {
-                        System.out.println("No puedes ir por ahí.");
-                    }
+                case "derecha":
+                   irDerecha();
                     break;
+
+                case "izquierda":
+                   irIzquierda();
+                    break;
+
+                case "mirar":
+
+                    break;
+
+                case "coger":
+
+                    break;
+
+                case "inventario":
+
+                    break;
+
+
+                case "salir":
+                    jugando = false;
+                    break;
+
+                default:
+                    System.out.println("este comando no existe");
 
                 // TODO 3: Leer el comando del usuario por teclado
                 //System.out.print("\n> ");
@@ -104,9 +117,10 @@ public class Juego {
 
             }
 
-            System.out.println("¡Gracias por jugar!");
-            scanner.close();
         }
+
+        System.out.println("¡Gracias por jugar!");
+        scanner.close();
 
     /*
     (Opcional - Buenas Prácticas)
@@ -115,5 +129,24 @@ public class Juego {
     private static void procesarComandoCoger(String comando) { ... }
     private static void mostrarInfoHabitacion() { ... }
     */
+    }
+    public static void irDerecha(){
+        if (habitacionActual < habitaciones.length - 1) {
+            habitacionActual++;
+            System.out.println(habitaciones[habitacionActual]);
+        } else {
+            System.out.println("No puedes ir por ahí.");
+        }
+
+    }
+
+    public static void irIzquierda(){
+        if (habitacionActual > 0) {
+            habitacionActual--;
+            System.out.println(habitaciones[habitacionActual]);
+        } else {
+            System.out.println("No puedes ir por ahí.");
+        }
+
     }
 }
