@@ -69,11 +69,8 @@ public class Juego {
             System.out.print("\n> ");
             String comando = scanner.nextLine().trim().toLowerCase();
 
-            System.out.println("Estás en la celda. Hay una puerta en los barrotes delante de tí, pero tiene un candado.");
-            System.out.println("Parece que el candado está oxidado");
-            System.out.println("");
-            System.out.println("Mirando alrededor ves una piedra");
-            System.out.println("pulsa 1 para cojer la piedra");
+            System.out.println("Estás en la celda. Hay una puerta en los barrotes a la izquierda");
+            System.out.println("Muévete por el mapa con IZQUIERDA y DERECHA");
 
             if (comando.equals("1")) {
                 inventario[0]="piedra";
