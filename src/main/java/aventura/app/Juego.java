@@ -50,13 +50,15 @@ public class Juego {
         System.out.println("------------------------------------------");
 
         // TODO 1a: Muestra la descripción general del juego
-        System.out.println("Escuchas a lo lejos el sonido de un sable de acero arrastrándose y" +
-                " rebotando lentamente por un suelo irregular, levemente solapado por lo que parecen ser pasos de una " +
-                "criatura que dudas de que sea humana. Cuando consigues abrir los ojos, sin siquiera recordar " +
-                "quién eres, te das cuenta de que estás en lo que parece ser una cárcel en " +
-                "una mazmorra derruida, oxidada, y con cierto olor a azufre." +
-                " " +
-                " Logras observar algo de luz de unas velas a lo lejos que alumbran lo justo y necesario");
+        System.out.println("Escuchas a lo lejos el sonido de un sable de acero arrastrándose ");
+        System.out.println("lentamente por un suelo irregular, a su vez disciernes  lo que ");
+        System.out.println("parecen ser pasos de una criatura que dudas de que sea humana. Cuando ");
+        System.out.println("consigues abrir los ojos, sin siquiera recordar quién eres, te das ");
+        System.out.println("cuenta de que estás en lo que parece ser una cárcel en una mazmorra derruida, ");
+        System.out.println("oxidada, y con cierto olor a azufre.  Logras observar algo de luz de unas ");
+        System.out.println("velas a lo lejos que alumbran lo justo y necesario.");
+        System.out.println("");
+        System.out.println("Introduce cualquier carácter para empezar");
         // TODO 1b: Muestra la descripción de la primera habitación
         // Pista: System.out.println(habitaciones[...]);
 
@@ -64,10 +66,26 @@ public class Juego {
 
         // TODO 2: Iniciar el bucle principal del juego (game loop)
         while (jugando) {
+            System.out.print("\n> ");
+            String comando = scanner.nextLine().trim().toLowerCase();
+
+            System.out.println("Estás en la celda. Hay una puerta en los barrotes delante de tí, pero tiene un candado.");
+            System.out.println("Parece que el candado está oxidado");
+            System.out.println("");
+            System.out.println("Mirando alrededor ves una piedra");
+            System.out.println("pulsa 1 para cojer la piedra");
+
+            if (comando.equals("1")) {
+                inventario[0]="piedra";
+                System.out.println("Tienes una piedra. Pulsa 2 para romper el candado");
+            }
+            if (comando == 2) {
+                inventario[0]=null;
+            }
 
             // TODO 3: Leer el comando del usuario por teclado
-            System.out.print("\n> ");
-            //String comando = ...;
+            //System.out.print("\n> ");
+            //String comando = scanner.nextLine().trim().toLowerCase();
 
             /*
             TODO 4: Crear un 'switch' o una estructura 'if-else if'
