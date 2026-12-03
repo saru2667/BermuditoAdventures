@@ -34,6 +34,7 @@ public class Juego {
     // El inventario del jugador. Tamaño fijo.
     private static String[] inventario = new String[5];
 
+
     // Variable que guarda la posición actual del jugador
     private static int habitacionActual = 0; // Empezamos en la primera habitación
 
@@ -67,26 +68,28 @@ public class Juego {
         while (jugando) {
             System.out.print("\n> ");
             String comando = scanner.nextLine().trim().toLowerCase();
-                        switch (comando) {
+            switch (comando) {
 
                 case "ayuda":
 
                     break;
 
                 case "derecha":
-                   irDerecha();
+                    irDerecha();
                     break;
 
                 case "izquierda":
-                   irIzquierda();
+                    irIzquierda();
                     break;
 
                 case "mirar":
-
+                    mirar();
                     break;
 
                 case "coger":
-
+                    System.out.println("Que objetos quieres coger");
+                    String objeto = scanner.nextLine();
+                    coger(objeto);
                     break;
 
                 case "inventario":
@@ -101,9 +104,9 @@ public class Juego {
                 default:
                     System.out.println("este comando no existe");
 
-                // TODO 3: Leer el comando del usuario por teclado
-                //System.out.print("\n> ");
-                //String comando = scanner.nextLine().trim().toLowerCase();
+                    // TODO 3: Leer el comando del usuario por teclado
+                    //System.out.print("\n> ");
+                    //String comando = scanner.nextLine().trim().toLowerCase();
 
             /*
             TODO 4: Crear un 'switch' o una estructura 'if-else if'
@@ -128,17 +131,24 @@ public class Juego {
     private static void mostrarInfoHabitacion() { ... }
     */
     }
-    public static void irDerecha(){
-        if (habitacionActual < habitaciones.length - 1) {
-            habitacionActual++;
-            System.out.println(habitaciones[habitacionActual]);
+
+    public static void irDerecha() {
+        if (habitacionActual == 0 && tieneLlaveVerde) {
+            if (habitacionActual < habitaciones.length - 1) {
+                habitacionActual++;
+                System.out.println(habitaciones[habitacionActual]);
+            }
+        } else if (habitacionActual != 0 && !tieneLlaveVerde) {
+            if (habitacionActual < habitaciones.length - 1) {
+                habitacionActual++;
+                System.out.println(habitaciones[habitacionActual]);
+            }
         } else {
             System.out.println("No puedes ir por ahí.");
         }
-
     }
 
-    public static void irIzquierda(){
+    public static void irIzquierda() {
         if (habitacionActual > 0) {
             habitacionActual--;
             System.out.println(habitaciones[habitacionActual]);
