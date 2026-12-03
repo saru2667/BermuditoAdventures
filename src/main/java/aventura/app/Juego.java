@@ -81,7 +81,7 @@ public class Juego {
                     }
                     break;
 
-                case "ir izquierda":
+                case "IZQUIERDA":
                     if (habitacionActual > 0) {
                         habitacionActual--;
                         System.out.println(habitaciones[habitacionActual]);
