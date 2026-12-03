@@ -79,7 +79,7 @@ public class Juego {
                 inventario[0]="piedra";
                 System.out.println("Tienes una piedra. Pulsa 2 para romper el candado");
             }
-            if (comando == 2) {
+            if (comando.equals("2")) {
                 inventario[0]=null;
             }
 
