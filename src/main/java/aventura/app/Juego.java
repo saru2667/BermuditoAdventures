@@ -155,6 +155,48 @@ public class Juego {
         } else {
             System.out.println("No puedes ir por ahí.");
         }
-
     }
-}
+        public static void mirar() {
+            boolean hayObjeto = false;
+            for (int i = 0; i < objetosMapa[habitacionActual].length; i++) {
+                String objetoActual = objetosMapa[habitacionActual][i];
+                if (objetoActual != null) {
+                    System.out.println("En la sala hay: " + objetoActual);
+                    hayObjeto = true;
+                }
+            }
+            if (!hayObjeto) {
+                System.out.println("No hay nada en la sala.");
+            }
+        }
+
+        private static boolean tieneLlaveVerde = false;
+
+        public static void coger(String objeto) {
+            boolean objetoEncontrado = false;
+            for (int i = 0; i < objetosMapa[habitacionActual].length; i++) {
+                String objetoActual = objetosMapa[habitacionActual][i];
+
+                if (objetoActual != null && objetoActual.equals(objeto)) {
+                    objetoEncontrado = true;
+
+                    for (int j = 0; j < inventario.length; j++) {
+                        if (inventario[j] == null) {
+                            inventario[j] = objeto;
+                            objetosMapa[habitacionActual][i] = null;
+                            System.out.println("Has cogido la " + objeto);
+                        }
+
+                        if (objeto.equals("llave verde")) {
+                            tieneLlaveVerde = true;
+                        }
+
+                        return;
+
+                    }
+                }
+            }
+        }
+    }
+
+
