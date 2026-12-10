@@ -66,12 +66,19 @@ public class Juego {
 
         // TODO 2: Iniciar el bucle principal del juego (game loop)
         
-        //bucle while del juego
+        /*bucle while 
+         En esta parte del codigo esta realizado el codigo while que hace que el juego se mantenga hasta
+         que se escriba el comando "salir"
+        */
         while (jugando) {
             System.out.print("\n> ");
             String comando = scanner.nextLine().trim().toLowerCase();
             
-            //swicht
+            /*swicht
+            Aqui esta el codigo switch con sus respectivos case que son los comandos que se tienen que escribir
+            para que puedas interactuar con el juego
+            En los case llamamos a su metodo que esta hecho mas abajo
+            */
             switch (comando) {
 
                 case "ayuda":
@@ -138,8 +145,11 @@ public class Juego {
     */
     }
 
-    //metodo derecha
-    
+    /*
+    metodo derecha
+    En este metodo esta escrito el codigo que hace que nuestro personaje vaya hacia la derecha
+    Esta escrito con un if y comprueba en que habitacion esta el personaje y si tiene la llave verde 
+    */
     public static void irDerecha() {
         if (habitacionActual == 0 && tieneLlaveVerde) {
             if (habitacionActual < habitaciones.length - 1) {
@@ -156,7 +166,10 @@ public class Juego {
         }
     }
 
-    //metodo izquierda
+    /*
+    metodo izquierda
+    en este metodo se comprueba donde esta  el personaje y se le resta 1 a la posicion
+    */
     public static void irIzquierda() {
         if (habitacionActual > 0) {
             habitacionActual--;
@@ -166,7 +179,11 @@ public class Juego {
         }
     }
     
-    //metodo mirar
+    /*
+    metodo mirar
+    con este metodo cuando escribes "mirar" te muestra lo que hay guardado en la posicion
+    en la que estas por ejemplo en la primera sala la llave verde
+    */
     
     public static void mirar() {
         boolean hayObjeto = false;
@@ -211,7 +228,10 @@ public class Juego {
         }
     }
     
-//metodo ayuda
+/*
+    metodo ayuda
+    en este metodo cuando escribes "ayuda" te imprime en pantalla la lista de comandos
+*/
     public static void ayuda() {
         System.out.println("Lista de comandos:");
         System.out.println("1.derecha");
@@ -223,7 +243,11 @@ public class Juego {
 
     }
     
-//metodo inventario
+/*
+    metodo inventario
+    en este metodo te muestro lo que has ido guardando en el inventario
+*/
+
     public static void mostrarInventario(){
         for (int i = 0; i < inventario.length; i++) {
             if (inventario[i] != null) {
