@@ -11,7 +11,7 @@
 **Temática del Juego:** Mazmorra Olvidada
 
 **Premisa:**
-> Escuchas a lo lejos el sonido de un sable de acero arrastrándose y rebotando lentamente por un suelo irregular, levemente solapado por lo que parecen ser pasos de una criatura que dudas de que sea humana. Cuando consigues abrir los ojos, sin siquiera recordar quién eres, te das cuenta de que estás en lo que parece ser una cárcel en una mazmorra derruida, oxidada, y con cierto olor a azufre. Logras observar algo de luz de unas velas a lo lejos que alumbran lo justo y necesario.
+> Escuchas a lo lejos el sonido de un sable de acero arrastrándose , acompañado por lo que parecen ser pasos de una criatura que dudas de que sea humana. Cuando consigues abrir los ojos, sin siquiera recordar quién eres, te das cuenta de que estás en lo que parece ser una cárcel en una mazmorra derruida, oxidada, y con cierto olor a azufre. Logras observar algo de luz de unas velas a lo lejos que alumbran lo justo y necesario.
 >
 > En tu celda hay una cama, una estantería y un váter roto. 
 
